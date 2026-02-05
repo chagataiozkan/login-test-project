@@ -1,7 +1,7 @@
 export default function Success() {
   return (
     <>
-      <p>Giriş başarılı</p>
+      <p>Giriş Başarılı</p>
     </>
   );
 }
