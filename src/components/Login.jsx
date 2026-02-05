@@ -98,8 +98,9 @@ export default function Login() {
               value={formData.email}
               onChange={handleChange}
               invalid={errors.email}
+              data-cy="email-input"
             />
-            {errors.email && <FormFeedback>{errorMessages.email}</FormFeedback>}
+            {errors.email && <FormFeedback data-cy="error-message">{errorMessages.email}</FormFeedback>}
           </FormGroup>
           <FormGroup>
             <Label for="password">Şifre:</Label>
@@ -111,9 +112,10 @@ export default function Login() {
               value={formData.password}
               onChange={handleChange}
               invalid={errors.password}
+              data-cy="password-input"
             />
             {errors.password && (
-              <FormFeedback>{errorMessages.password}</FormFeedback>
+              <FormFeedback data-cy="error-message">{errorMessages.password}</FormFeedback>
             )}
           </FormGroup>
           <FormGroup check>
@@ -124,15 +126,16 @@ export default function Login() {
               checked={formData.checkbox}
               onChange={handleChange}
               invalid={errors.checkbox}
+              data-cy="checkbox-input"
             />{" "}
             <Label htmlFor="checkbox" check>
               Şartları kabul ediyorum.
             </Label>
             {errors.checkbox && (
-              <FormFeedback>{errorMessages.checkbox}</FormFeedback>
+              <FormFeedback data-cy="error-message">{errorMessages.checkbox}</FormFeedback>
             )}
           </FormGroup>
-          <Button disabled={!isValid}>Giriş Yap</Button>
+          <Button data-cy="submit-button" type="submit" disabled={!isValid}>Giriş Yap</Button>
         </Form>
       </CardBody>
     </Card>
